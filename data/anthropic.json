@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T16:42:22Z",
+  "updated_at": "2026-12-31T17:39:47Z",
   "sources": {
     "organization": "https://rdap.arin.net/registry/entity/AP-2440",
     "asn": "https://rdap.arin.net/registry/autnum/{asn}",
